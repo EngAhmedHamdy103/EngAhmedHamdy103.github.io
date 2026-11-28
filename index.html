@@ -7,7 +7,7 @@
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { background: #0f0f0f; color: #ffffff; font-family: Arial, sans-serif; text-align: center; padding: 20px; }
-        .profile { width: 130px; height: 130px; border-radius: 50%; border: 4px solid #f5c518; object-fit: cover; margin: 20px auto 10px; display: block; }
+        .profile { width: 130px; height: 130px; border-radius: 50%; border: 4px solid #f5c518; object-fit: cover; margin: 20px auto 10px; display: block; background:#000; }
         h1 { color: #f5c518; font-size: 32px; }
         .job { color: #cccccc; margin: 8px 0; }
         .bio { max-width: 600px; margin: 15px auto; color: #dddddd; line-height: 1.7; }
@@ -20,6 +20,7 @@
         .card { background: #1a1a1a; padding: 12px; border-radius: 18px; width: 300px; border: 1px solid #333333; }
         .card img { width: 100%; border-radius: 12px; display: block; }
         .card p { margin-top: 10px; color: #f5c518; font-weight: bold; }
+        .card span { display:block; color:#aaa; font-size:13px; margin-top:4px; font-weight:normal; }
         .services { background: #1a1a1a; max-width: 700px; margin: 20px auto; padding: 20px; border-radius: 18px; text-align: left; line-height: 2; }
         .services b { color: #f5c518; }
         .whatsapp { display: inline-block; background: #25D366; color: #ffffff; padding: 15px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 18px; margin: 25px 0; }
@@ -28,11 +29,12 @@
 </head>
 <body>
 
-    <img class="profile" src="profile.jpg.jpg" alt="Ahmed Hamdy">
+    <img class="profile" src="logo.jpg" alt="Ahmed Hamdy - AH Logo">
 
     <h1>Ahmed Hamdy</h1>
     <p class="job">Graphic Designer | Web Developer | Zagazig, Egypt</p>
     <p class="bio">I am Ahmed Hamdy, a Graphic Designer and Web Developer. I create professional logos, social media posts, posters, business cards, and portfolio websites with a unique black and gold luxury style that delivers your message perfectly.</p>
+    <p style="color:#f5c518; font-weight:bold; margin-top:5px;">📞 01117764696 | 📸 @ahmed_hamdy_103</p>
 
     <div class="socials">
         <a href="https://www.instagram.com/ahmed_hamdy_103" target="_blank">Instagram</a>
@@ -41,10 +43,21 @@
         <a href="https://github.com/EngAhmedHamdy103" target="_blank">GitHub</a>
     </div>
 
+    <a class="whatsapp" href="https://wa.me/201117764696?text=Hello%20Ahmed%2C%20I%20want%20to%20order%20a%20design" target="_blank">Order Your Design on WhatsApp - 01117764696</a>
+
     <div class="section">
+        <h2>✦ My Brand - AH ✦</h2>
+        <div class="grid">
+            <div class="card"><img src="logo.jpg" alt="AH Logo"><p>AH - My Official Logo</p><span>Ahmed Hamdy - Graphic Designer</span></div>
+            <div class="card"><img src="cover.jpg" alt="AH Cover"><p>AH - Brand Cover</p><span>01117764696 | @ahmed_hamdy_103</span></div>
+            <div class="card"><img src="card.jpg" alt="My Business Card"><p>My Business Card</p><span>Ready For Print - Luxury Black & Gold</span></div>
+            <div class="card"><img src="brand.jpg" alt="Full Brand"><p>Full Brand Identity</p><span>Logo - Card - Laptop - Branding</span></div>
+        </div>
+
         <h2>Logo Designs</h2>
         <div class="grid">
-            <div class="card"><img src="Logo-Designs/burger-logo.jpg" alt="Burger Logo"><p>BURGER HOUSE - Burger Logo</p></div>
+            <div class="card"><img src="Logo-Designs/burger-logo.
+jpg" alt="Burger Logo"><p>BURGER HOUSE - Burger Logo</p></div>
             <div class="card"><img src="Logo-Designs/coffee-logo.jpg" alt="Coffee Logo"><p>CAIRO ROAST - Coffee Logo</p></div>
             <div class="card"><img src="Logo-Designs/gym-logo.jpg" alt="Gym Logo"><p>IRON HOUSE - Gym Logo</p></div>
         </div>
@@ -55,9 +68,18 @@
             <div class="card"><img src="Social-Media-Designs/cafe-opening.jpg" alt="Cafe Opening"><p>Cafe Grand Opening</p></div>
             <div class="card"><img src="Social-Media-Designs/ramadan-post.jpg" alt="Ramadan Post"><p>Ramadan Kareem</p></div>
             <div class="card"><img src="Social-Media-Designs/Web-services-post.jpg" alt="Web Services"><p>Web Services - My Design</p></div>
+            <div class="card"><img src="realestate.jpg" alt="Real Estate"><p>Real Estate Post - Arabic</p><span>Villa Design - Social Media</span></div>
+            <div class="card"><img src="gym-brand.jpg" alt="Gym Branding"><p>IRON HOUSE - Full Branding</p><span>T-Shirt - Poster - Card</span></div>
         </div>
 
-        <h2>Business Cards &amp; Posters</h2>
+        <h2>Brand Identity & Menus</h2>
+        <div class="grid">
+            <div class="card"><img src="perfume.jpg" alt="Perfume Brand"><p>NOIR OR - Perfume Brand</p><span>Luxury Brand Identity</span></div>
+            <div class="card"><img src="menu.jpg" alt="Restaurant Menu"><p>BURGER FAKHER - Menu</p><span>Arabic Restaurant Menu Design</span></div>
+            <div class="card"><img src="wedding.jpg" alt="Wedding Invitation"><p>Luxury Wedding Invitation</p><span>Arabic Calligraphy - Gold & Black</span></div>
+        </div>
+
+        <h2>Business Cards & Posters</h2>
         <div class="grid">
             <div class="card"><img src="Posters/concert-poster.jpg" alt="Concert Poster"><p>CAIRO NIGHTS LIVE - Poster</p></div>
         </div>
@@ -65,15 +87,16 @@
 
     <h2>My Services</h2>
     <div class="services">
-        <b>✔</b> Professional Logo Design<br>
-        <b>✔</b> Social Media Post Design<br>
-        <b>✔</b> Posters &amp; Business Cards Design<br>
-        <b>✔</b> Portfolio &amp; Business Websites<br>
-        <b>✔</b> Full Visual Identity For Your Project
+        <b>✔️</b> Professional Logo Design<br>
+        <b>✔️</b> Social Media Post Design<br>
+        <b>✔️</b> Posters & Business Cards Design<br>
+        <b>✔️</b> Portfolio & Business Websites<br>
+        <b>✔️</b> Full Visual Identity For Your Project<br>
+        <b>✔️</b> Menus & Wedding Invitations - Arabic & English
     </div>
 
     <a class="whatsapp" href="https://wa.me/201117764696?text=Hello%20Ahmed%2C%20I%20want%20to%20order%20a%20design" target="_blank">Order Your Design on WhatsApp - 01117764696</a>
-    <p class="footer">© 2026 Ahmed Hamdy - Designed by Ahmed Hamdy | @engahmedhamdy103 | WhatsApp: 01117764696</p>
+    <p class="footer">© 2026 Ahmed Hamdy - Designed by Ahmed Hamdy | @ahmed_hamdy_103 | WhatsApp: 01117764696</p>
 
 </body>
 </html>
