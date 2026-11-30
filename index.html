@@ -1,102 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmed Hamdy | Graphic Designer & Web Developer</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { background: #0f0f0f; color: #ffffff; font-family: Arial, sans-serif; text-align: center; padding: 20px; }
-        .profile { width: 130px; height: 130px; border-radius: 50%; border: 4px solid #f5c518; object-fit: cover; margin: 20px auto 10px; display: block; background:#000; }
-        h1 { color: #f5c518; font-size: 32px; }
-        .job { color: #cccccc; margin: 8px 0; }
-        .bio { max-width: 600px; margin: 15px auto; color: #dddddd; line-height: 1.7; }
-        .socials { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin: 20px 0; }
-        .socials a { background: #1e1e1e; color: #f5c518; padding: 10px 18px; border-radius: 25px; text-decoration: none; font-weight: bold; border: 1px solid #f5c518; }
-        .socials a:hover { background: #f5c518; color: #000000; }
-        h2 { color: #f5c518; margin: 35px 0 15px; font-size: 26px; }
-        .section { max-width: 1000px; margin: auto; }
-        .grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
-        .card { background: #1a1a1a; padding: 12px; border-radius: 18px; width: 300px; border: 1px solid #333333; }
-        .card img { width: 100%; border-radius: 12px; display: block; }
-        .card p { margin-top: 10px; color: #f5c518; font-weight: bold; }
-        .card span { display:block; color:#aaa; font-size:13px; margin-top:4px; font-weight:normal; }
-        .services { background: #1a1a1a; max-width: 700px; margin: 20px auto; padding: 20px; border-radius: 18px; text-align: left; line-height: 2; }
-        .services b { color: #f5c518; }
-        .whatsapp { display: inline-block; background: #25D366; color: #ffffff; padding: 15px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 18px; margin: 25px 0; }
-        .footer { color: #888888; margin: 20px 0; font-size: 14px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENG. AHMED HAMDY | Graphic Designer</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+body{background:#0a0a0a;color:#fff;text-align:center;padding-top:70px}
+.navbar{position:fixed;top:0;left:0;right:0;background:#0a0a0ae6;border-bottom:1px solid #f5c51855;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;z-index:100}
+.nav-left{display:flex;align-items:center;gap:10px}
+.nav-left img{width:42px;height:42px;border-radius:50%;border:2px solid #f5c518;object-fit:cover}
+.nav-left b{font-size:16px;line-height:1.1;text-align:left}
+.nav-left b span{color:#f5c518}
+.nav-btn{background:#f5c518;color:#000;text-decoration:none;font-weight:bold;font-size:13px;padding:9px 16px;border-radius:50px}
+.logo{width:170px;height:170px;border-radius:50%;border:3px solid #f5c518;margin-top:30px;object-fit:cover}
+h1{font-size:30px;margin-top:15px} h1 span{color:#f5c518}
+.sub{color:#bbb;margin-top:10px;line-height:1.7}
+.badge{display:inline-block;background:#1a1a1a;border:1px solid #f5c518;color:#f5c518;padding:7px 15px;border-radius:50px;margin-top:15px;font-size:13px;font-weight:bold}
+.card-img{width:92%;max-width:420px;border-radius:18px;border:1px solid #f5c518;margin:22px auto;display:block}
+.btn{display:block;max-width:360px;margin:12px auto;padding:16px;border-radius:50px;text-decoration:none;font-weight:bold}
+.gold{background:#f5c518;color:#000} .dark{background:#1a1a1a;color:#fff;border:1px solid #333} .green{background:#25D366;color:#fff}
+.section{padding:25px 18px} .section h2{color:#f5c518;font-size:24px}
+.work-box{background:#111;border:1px solid #222;border-radius:20px;padding:15px;margin:18px auto;max-width:720px}
+.work-box img{width:100%;border-radius:15px} .work-box h3{color:#f5c518;margin:12px 0 6px}
+.tag{display:inline-block;background:#f5c518;color:#000;font-size:12px;font-weight:bold;padding:4px 10px;border-radius:20px;margin-bottom:8px}
+footer{padding:25px;color:#777;font-size:13px}
+</style>
 </head>
 <body>
-
-    <img class="profile" src="logo.jpg" alt="Ahmed Hamdy - AH Logo">
-
-    <h1>Ahmed Hamdy</h1>
-    <p class="job">Graphic Designer | Web Developer | Zagazig, Egypt</p>
-    <p class="bio">I am Ahmed Hamdy, a Graphic Designer and Web Developer. I create professional logos, social media posts, posters, business cards, and portfolio websites with a unique black and gold luxury style that delivers your message perfectly.</p>
-    <p style="color:#f5c518; font-weight:bold; margin-top:5px;">📞 01117764696 | 📸 @ahmed_hamdy_103</p>
-
-    <div class="socials">
-        <a href="https://www.instagram.com/ahmed_hamdy_103" target="_blank">Instagram</a>
-        <a href="https://www.facebook.com/100080980163057" target="_blank">Facebook</a>
-        <a href="https://www.threads.com/@ahmed_hamdy_103" target="_blank">Threads</a>
-        <a href="https://github.com/EngAhmedHamdy103" target="_blank">GitHub</a>
-    </div>
-
-    <a class="whatsapp" href="https://wa.me/201117764696?text=Hello%20Ahmed%2C%20I%20want%20to%20order%20a%20design" target="_blank">Order Your Design on WhatsApp - 01117764696</a>
-
-    <div class="section">
-        <h2>✦ My Brand - AH ✦</h2>
-        <div class="grid">
-            <div class="card"><img src="logo.jpg" alt="AH Logo"><p>AH - My Official Logo</p><span>Ahmed Hamdy - Graphic Designer</span></div>
-            <div class="card"><img src="cover.jpg" alt="AH Cover"><p>AH - Brand Cover</p><span>01117764696 | @ahmed_hamdy_103</span></div>
-            <div class="card"><img src="card.jpg" alt="My Business Card"><p>My Business Card</p><span>Ready For Print - Luxury Black & Gold</span></div>
-            <div class="card"><img src="brand.jpg" alt="Full Brand"><p>Full Brand Identity</p><span>Logo - Card - Laptop - Branding</span></div>
-        </div>
-
-        <h2>Logo Designs</h2>
-        <div class="grid">
-            <div class="card"><img src="Logo-Designs/burger-logo.
-jpg" alt="Burger Logo"><p>BURGER HOUSE - Burger Logo</p></div>
-            <div class="card"><img src="Logo-Designs/coffee-logo.jpg" alt="Coffee Logo"><p>CAIRO ROAST - Coffee Logo</p></div>
-            <div class="card"><img src="Logo-Designs/gym-logo.jpg" alt="Gym Logo"><p>IRON HOUSE - Gym Logo</p></div>
-        </div>
-
-        <h2>Social Media Designs</h2>
-        <div class="grid">
-            <div class="card"><img src="Social-Media-Designs/fashion-post.jpg" alt="Fashion Post"><p>Fashion - 50% OFF</p></div>
-            <div class="card"><img src="Social-Media-Designs/cafe-opening.jpg" alt="Cafe Opening"><p>Cafe Grand Opening</p></div>
-            <div class="card"><img src="Social-Media-Designs/ramadan-post.jpg" alt="Ramadan Post"><p>Ramadan Kareem</p></div>
-            <div class="card"><img src="Social-Media-Designs/Web-services-post.jpg" alt="Web Services"><p>Web Services - My Design</p></div>
-            <div class="card"><img src="realestate.jpg" alt="Real Estate"><p>Real Estate Post - Arabic</p><span>Villa Design - Social Media</span></div>
-            <div class="card"><img src="gym-brand.jpg" alt="Gym Branding"><p>IRON HOUSE - Full Branding</p><span>T-Shirt - Poster - Card</span></div>
-        </div>
-
-        <h2>Brand Identity & Menus</h2>
-        <div class="grid">
-            <div class="card"><img src="perfume.jpg" alt="Perfume Brand"><p>NOIR OR - Perfume Brand</p><span>Luxury Brand Identity</span></div>
-            <div class="card"><img src="menu.jpg" alt="Restaurant Menu"><p>BURGER FAKHER - Menu</p><span>Arabic Restaurant Menu Design</span></div>
-            <div class="card"><img src="wedding.jpg" alt="Wedding Invitation"><p>Luxury Wedding Invitation</p><span>Arabic Calligraphy - Gold & Black</span></div>
-        </div>
-
-        <h2>Business Cards & Posters</h2>
-        <div class="grid">
-            <div class="card"><img src="Posters/concert-poster.jpg" alt="Concert Poster"><p>CAIRO NIGHTS LIVE - Poster</p></div>
-        </div>
-    </div>
-
-    <h2>My Services</h2>
-    <div class="services">
-        <b>✔️</b> Professional Logo Design<br>
-        <b>✔️</b> Social Media Post Design<br>
-        <b>✔️</b> Posters & Business Cards Design<br>
-        <b>✔️</b> Portfolio & Business Websites<br>
-        <b>✔️</b> Full Visual Identity For Your Project<br>
-        <b>✔️</b> Menus & Wedding Invitations - Arabic & English
-    </div>
-
-    <a class="whatsapp" href="https://wa.me/201117764696?text=Hello%20Ahmed%2C%20I%20want%20to%20order%20a%20design" target="_blank">Order Your Design on WhatsApp - 01117764696</a>
-    <p class="footer">© 2026 Ahmed Hamdy - Designed by Ahmed Hamdy | @ahmed_hamdy_103 | WhatsApp: 01117764696</p>
-
+<div class="navbar"><div class="nav-left"><img src="logo.jpg"><b><span>AH</span> AHMED HAMDY</b></div><a class="nav-btn" href="https://wa.me/201117764696">اطلب دلوقتي</a></div>
+<img class="logo" src="logo.jpg"><h1>ENG. <span>AHMED HAMDY</span></h1>
+<p class="sub">AI & Cyber Security Student<br>Graphic Designer | Web Developer<br>Turning Ideas Into Luxury Brands ✨</p>
+<div class="badge">🔥 متاح لاستقبال طلبات جديدة</div>
+<img class="card-img" src="card.jpg">
+<a class="btn green" href="https://wa.me/201117764696">💬 واتساب - اطلب خدمتك دلوقتي</a>
+<a class="btn dark" href="https://www.facebook.com/100080980163057">📘 Facebook Page</a>
+<a class="btn dark" href="https://www.instagram.com/ahmed_hamdy_103">📸 Instagram @ahmed_hamdy_103</a>
+<div class="section"><h2>أعمالي 🔥 My Work</h2>
+<div class="work-box"><img src="brand.jpg"><h3>1. Brand Identity - AH</h3></div>
+<div class="work-box"><img src="perfume.jpg"><h3>2. NOIR OR - Luxury Perfume</h3></div>
+<div class="work-box"><img src="menu.jpg"><h3>3. BURGER FAKHER - Restaurant Menu</h3></div>
+<div class="work-box"><img src="realestate.jpg"><h3>4. فيلتك أحلامك - Real Estate</h3></div>
+<div class="work-box"><img src="gym-brand.jpg"><h3>5. IRON HOUSE - Gym Branding</h3></div>
+<div class="work-box"><span class="tag">جديد ✨</span><img src="ramadan.jpg"><h3>6. Ramadan Kareem</h3></div>
+<div class="work-box"><span class="tag">جديد ✨</span><img src="cairo-nights.jpg"><h3>7. CAIRO NIGHTS LIVE</h3></div>
+<div class="work-box"><span class="tag">جديد ✨</span><img src="cairo-roast-opening.jpg"><h3>8. CAIRO ROAST - Grand Opening</h3></div>
+<div class="work-box"><span class="tag">جديد ✨</span><img src="fashion.jpg"><h3>9. Fashion - 50% OFF</h3></div>
+<div class="work-box"><span class="tag">لوجو ✨</span><img src="iron-logo.jpg"><h3>10. IRON HOUSE Logo</h3></div>
+<div class="work-box"><span class="tag">لوجو ✨</span><img src="cairo-roast-logo.jpg"><h3>11.
+CAIRO ROAST Logo</h3></div>
+<div class="work-box"><span class="tag">لوجو ✨</span><img src="burger-logo.jpg"><h3>12. BURGER HOUSE Logo</h3></div>
+<div class="work-box" style="border:2px solid #f5c518"><span class="tag">جديد ✨</span><img src="web-dev.jpg"><h3>13. تطوير الويب - Web Development</h3><p>تصميم واجهات جذابة + متاجر إلكترونية + SEO</p></div>
+</div>
+<a class="btn gold" href="https://wa.me/201117764696">اطلب الباكيدج دلوقتي 👇</a>
+<footer>© 2026 ENG. AHMED HAMDY<br>📞 01117764696 | 📸 @ahmed_hamdy_103</footer>
 </body>
 </html>
+
+
+    
