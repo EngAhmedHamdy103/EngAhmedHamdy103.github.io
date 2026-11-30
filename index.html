@@ -7,6 +7,21 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
 body{background:#0a0a0a;color:#fff;text-align:center;padding-top:70px}
+.watermark-logo{
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  width:650px;
+  max-width:90%;
+  opacity:0.05;
+  pointer-events:none;
+  z-index:0;
+}
+body > *:not(.watermark-logo){
+  position:relative;
+  z-index:1;
+}
 .navbar{position:fixed;top:0;left:0;right:0;background:#0a0a0ae6;border-bottom:1px solid #f5c51855;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;z-index:100}
 .nav-left{display:flex;align-items:center;gap:10px}
 .nav-left img{width:42px;height:42px;border-radius:50%;border:2px solid #f5c518;object-fit:cover}
@@ -28,6 +43,7 @@ footer{padding:25px;color:#777;font-size:13px}
 </style>
 </head>
 <body>
+<img src="logo.jpg" class="watermark-logo">
 <div class="navbar"><div class="nav-left"><img src="logo.jpg"><b><span>AH</span> AHMED HAMDY</b></div><a class="nav-btn" href="https://wa.me/201117764696">اطلب دلوقتي</a></div>
 <img class="logo" src="logo.jpg"><h1>ENG. <span>AHMED HAMDY</span></h1>
 <p class="sub">AI & Cyber Security Student<br>Graphic Designer | Web Developer<br>Turning Ideas Into Luxury Brands ✨</p>
@@ -44,16 +60,13 @@ footer{padding:25px;color:#777;font-size:13px}
 <div class="work-box"><img src="gym-brand.jpg"><h3>5. IRON HOUSE - Gym Branding</h3></div>
 <div class="work-box"><span class="tag">جديد ✨</span><img src="ramadan.jpg"><h3>6. Ramadan Kareem</h3></div>
 <div class="work-box"><span class="tag">جديد ✨</span><img src="cairo-nights.jpg"><h3>7. CAIRO NIGHTS LIVE</h3></div>
-<div class="work-box"><span class="tag">جديد ✨</span><img src="cairo-roast-opening.jpg"><h3>8. CAIRO ROAST - Grand Opening</h3></div>
-<div class="work-box"><span class="tag">جديد ✨</span><img src="fashion.jpg"><h3>9. Fashion - 50% OFF</h3></div>
+    <div class="work-box"><span class="tag">جديد ✨</span><img src="fashion.jpg"><h3>9. Fashion - 50% OFF</h3></div>
 <div class="work-box"><span class="tag">لوجو ✨</span><img src="iron-logo.jpg"><h3>10. IRON HOUSE Logo</h3></div>
 <div class="work-box"><span class="tag">لوجو ✨</span><img src="burger-logo.jpg"><h3>12. BURGER HOUSE Logo</h3></div>
-<div class="work-box" style="border:2px solid #f5c518"><span class="tag">جديد ✨</span><img src="web-dev.jpg"><h3>13. 
+<div class="work-box" style="border:2px solid #f5c518"><span class="tag">جديد ✨</span><img src="web-dev.jpg"><h3>13. Web Development</h3></div>
 </div>
 <a class="btn gold" href="https://wa.me/201117764696">اطلب الباكيدج دلوقتي 👇</a>
 <footer>© 2026 ENG. AHMED HAMDY<br>📞 01117764696 | 📸 @ahmed_hamdy_103</footer>
 </body>
 </html>
-
-
-    
+<div class="work-box"><span class="tag">جديد ✨</span><img src="cairo-roast-opening.jpg"><h3>8. CAIRO ROAST - Grand Opening</h3></div>
