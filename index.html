@@ -7,17 +7,7 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
 body{background:#0a0a0a;color:#fff;text-align:center;padding-top:70px}
-.watermark-logo{
-  position:fixed;
-  top:50%;
-  left:50%;
-  transform:translate(-50%, -50%);
-  width:650px;
-  max-width:90%;
-  opacity:0.05;
-  pointer-events:none;
-  z-index:0;
-}
+.watermark-logo{position:fixed;top:50%;left:50%;transform:translate(-50%, -50%);width:650px;max-width:90%;opacity:0.05;pointer-events:none;z-index:0}
 .navbar{position:fixed;top:0;left:0;right:0;background:#0a0a0ae6;border-bottom:1px solid #f5c51855;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;z-index:100}
 .nav-left{display:flex;align-items:center;gap:10px}
 .nav-left img{width:42px;height:42px;border-radius:50%;border:2px solid #f5c518;object-fit:cover}
@@ -25,9 +15,13 @@ body{background:#0a0a0a;color:#fff;text-align:center;padding-top:70px}
 .nav-left b span{color:#f5c518}
 .nav-btn{background:#f5c518;color:#000;text-decoration:none;font-weight:bold;font-size:13px;padding:9px 16px;border-radius:50px}
 .logo{width:170px;height:170px;border-radius:50%;border:3px solid #f5c518;margin-top:30px;object-fit:cover}
-h1{font-size:30px;margin-top:15px} h1 span{color:#f5c518}
-.sub{color:#bbb;margin-top:10px;line-height:1.7}
-.badge{display:inline-block;background:#1a1a1a;border:1px solid #f5c518;color:#f5c518;padding:7px 15px;border-radius:50px;margin-top:15px;font-size:13px;font-weight:bold}
+h1{font-size:30px;margin-top:15px;letter-spacing:1px} h1 span{color:#f5c518}
+.bio{margin-top:16px;line-height:1.9}
+.bio-title{color:#f5c518;font-size:15px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+.bio-line{width:40px;height:1px;background:#f5c518;display:block;margin:12px auto}
+.bio-text{color:#d8d8d8;font-size:15px;line-height:1.8}
+.bio-text b{color:#fff}
+.badge{display:inline-block;background:#1a1a1a;border:1px solid #f5c518;color:#f5c518;padding:8px 18px;border-radius:50px;margin-top:18px;font-size:13px;letter-spacing:0.5px}
 .card-img{width:92%;max-width:420px;border-radius:18px;border:1px solid #f5c518;margin:22px auto;display:block}
 .btn{display:block;max-width:360px;margin:12px auto;padding:16px;border-radius:50px;text-decoration:none;font-weight:bold}
 .gold{background:#f5c518;color:#000} .dark{background:#1a1a1a;color:#fff;border:1px solid #333} .green{background:#25D366;color:#fff}
@@ -42,8 +36,14 @@ footer{padding:25px;color:#777;font-size:13px;position:relative;z-index:1}
 <img src="logo.jpg" class="watermark-logo">
 <div class="navbar"><div class="nav-left"><img src="logo.jpg"><b><span>AH</span> AHMED HAMDY</b></div><a class="nav-btn" href="https://wa.me/201117764696">اطلب دلوقتي</a></div>
 <img class="logo" src="logo.jpg"><h1>ENG. <span>AHMED HAMDY</span></h1>
-<p class="sub">AI & Cyber Security Student<br>Graphic Designer | Web Developer<br>Turning Ideas Into Luxury Brands ✨</p>
-<div class="badge">🔥 متاح لاستقبال طلبات جديدة</div>
+
+<div class="bio">
+  <div class="bio-title">Graphic Designer &nbsp;|&nbsp; Brand Identity</div>
+  <span class="bio-line"></span>
+  <p class="bio-text">I Design <b>Luxury Identities</b>, Not Just Logos<br>أصمّم هويات فاخرة تليق بطموح علامتك التجارية</p>
+</div>
+
+<div class="badge">متاح لاستقبال طلبات جديدة</div>
 <img class="card-img" src="card.jpg">
 <a class="btn green" href="https://wa.me/201117764696">💬 واتساب - اطلب خدمتك دلوقتي</a>
 <a class="btn dark" href="https://www.facebook.com/share/1FfRmGryxC/?mibextid=wwXIfr">📘 Facebook Page</a>
@@ -59,13 +59,9 @@ footer{padding:25px;color:#777;font-size:13px;position:relative;z-index:1}
 <div class="work-box"><span class="tag">جديد ✨</span><img src="cairo-roast-opening.jpg"><h3>8. CAIRO ROAST - Grand Opening</h3></div>
 <div class="work-box"><span class="tag">جديد ✨</span><img src="fashion.jpg"><h3>9. Fashion - 50% OFF</h3></div>
 <div class="work-box"><span class="tag">لوجو ✨</span><img src="iron-logo.jpg"><h3>10. IRON HOUSE Logo</h3></div>
-<div class="work-box"><span class="tag">لوجو ✨</span><img src="burger-logo.jpg"><h3>12. BURGER HOUSE Logo</h3></div>
-<div class="work-box" style="border:2px solid #f5c518"><span class="tag">جديد ✨</span><img src="web-dev.jpg"><h3>13. Web Development</h3></div>
+<div class="work-box"><span class="tag">لوجو ✨</span><img src="burger-logo.jpg"><h3>11. BURGER HOUSE Logo</h3></div>
 </div>
 <a class="btn gold" href="https://wa.me/201117764696">اطلب الباكيدج دلوقتي 👇</a>
 <footer>© 2026 ENG. AHMED HAMDY<br>📞 01117764696 | 📸 @ahmed_hamdy_103</footer>
 </body>
 </html>
-
-
-  
