@@ -67,7 +67,7 @@ nav a:hover{color:var(--gold2)}
 .work figcaption .cat{display:inline-block;background:var(--gold);color:#1a140a;font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px;margin-bottom:6px}
 .logos{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:22px}
 .logos .work img{aspect-ratio:16/9}
-.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1;background:linear-gradient(135deg,#2a231a,#1c1916);text-align:center;padding:20px;min-height:220px}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1;background:linear-gradient(135deg,#2a231a,#1c1916);text-align:center;padding:20px;min-height:220px;gap:6px}.ph .cat{background:var(--gold);color:#1a140a;font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px}
 .ph span{font-size:44px}.ph b{font-size:20px;margin:10px 0 6px}.ph small{color:var(--mute);font-size:14px}
 .about .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
 .about img{border-radius:8px;border:1px solid var(--gold);aspect-ratio:1;object-fit:cover;width:100%}
@@ -143,12 +143,12 @@ dialog button{display:block;margin:0 auto 12px;background:#1c1916;border:1px sol
 <figure class="work" data-cat="menu" tabindex="0" role="button"><img src="menu.jpg" alt="BURGER FAKHER" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">منيو ومطاعم</span><b>BURGER FAKHER</b>تصميم منيو مطعم</figcaption></figure>
 <figure class="work" data-cat="social" tabindex="0" role="button"><img src="cairo-roast-opening.jpg" alt="CAIRO ROAST" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">سوشيال ميديا</span><b>CAIRO ROAST</b>إعلان افتتاح</figcaption></figure>
 <figure class="work" data-cat="ads" tabindex="0" role="button"><img src="realestate.jpg" alt="فيلتك أحلامك" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">إعلانات</span><b>فيلتك أحلامك</b>إعلان عقاري</figcaption></figure>
-<figure class="work" data-cat="social" tabindex="0" role="button"><div class="ph"><span>🌙</span><b>Ramadan Kareem</b><small>بوست رمضان</small></div><figcaption><span class="cat">سوشيال ميديا</span><b>Ramadan Kareem</b>تصميم بوست رمضان</figcaption></figure>
-<figure class="work" data-cat="social" tabindex="0" role="button"><div class="ph"><span>🎶</span><b>CAIRO NIGHTS LIVE</b><small>بوستر حفلة</small></div><figcaption><span class="cat">سوشيال ميديا</span><b>CAIRO NIGHTS LIVE</b>بوستر حفلة</figcaption></figure>
-<figure class="work" data-cat="ads" tabindex="0" role="button"><div class="ph"><span>🛍️</span><b>Fashion - 50% OFF</b><small>إعلان خصم</small></div><figcaption><span class="cat">إعلانات</span><b>Fashion - 50% OFF</b>إعلان خصم</figcaption></figure>
-<figure class="work" data-cat="brand" tabindex="0" role="button"><div class="ph"><span>💼</span><b>Business Card</b><small>كارت شخصي</small></div><figcaption><span class="cat">هوية بصرية</span><b>Business Card</b>كارت ومطبوعات</figcaption></figure>
-<figure class="work" data-cat="menu" tabindex="0" role="button"><div class="ph"><span>☕</span><b>Cafe Menu</b><small>منيو كافيه</small></div><figcaption><span class="cat">منيو ومطاعم</span><b>Cafe Menu</b>تصميم منيو كافيه</figcaption></figure>
-<figure class="work" data-cat="ads" tabindex="0" role="button"><div class="ph"><span>📦</span><b>Packaging</b><small>تغليف منتج</small></div><figcaption><span class="cat">إعلانات</span><b>Packaging</b>تصميم تغليف</figcaption></figure>
+<figure class="work" data-cat="social" tabindex="0" role="button"><div class="ph"><span>🌙</span><span class="cat">سوشيال ميديا</span><b>Ramadan Kareem</b><small>تصميم بوست رمضان</small></div></figure>
+<figure class="work" data-cat="social" tabindex="0" role="button"><div class="ph"><span>🎶</span><span class="cat">سوشيال ميديا</span><b>CAIRO NIGHTS LIVE</b><small>بوستر حفلة</small></div></figure>
+<figure class="work" data-cat="ads" tabindex="0" role="button"><div class="ph"><span>🛍️</span><span class="cat">إعلانات</span><b>Fashion - 50% OFF</b><small>إعلان خصم</small></div></figure>
+<figure class="work" data-cat="brand" tabindex="0" role="button"><div class="ph"><span>💼</span><span class="cat">هوية بصرية</span><b>Business Card</b><small>كارت ومطبوعات</small></div></figure>
+<figure class="work" data-cat="menu" tabindex="0" role="button"><div class="ph"><span>☕</span><span class="cat">منيو ومطاعم</span><b>Cafe Menu</b><small>تصميم منيو كافيه</small></div></figure>
+<figure class="work" data-cat="ads" tabindex="0" role="button"><div class="ph"><span>📦</span><span class="cat">إعلانات</span><b>Packaging</b><small>تصميم تغليف منتج</small></div></figure>
 </div>
 <div class="logos">
 <figure class="work" data-cat="logo" tabindex="0" role="button"><img src="iron-logo.jpg" alt="IRON HOUSE" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">لوجو</span><b>IRON HOUSE</b>لوجو</figcaption></figure>
@@ -187,3 +187,4 @@ var mb=document.getElementById("menuBtn"),mn=document.getElementById("mobileNav"
 </script>
 </body>
 </html>
++
