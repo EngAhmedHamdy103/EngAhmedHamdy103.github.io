@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أحمد حمدي | مصمم هوية بصرية ولوجو في مصر | ENG. Ahmed Hamdy </title>
+<title>أحمد حمدي | مصمم هوية بصرية ولوجو في مصر | ENG. 【entity-AHMED HAMDY¦canonical_name=AHMED HAMDY】</title>
 <meta name="description" content="مصمم جرافيك متخصص في الهوية البصرية واللوجو للمطاعم والجيمات والعلامات الفاخرة. اطلب تصميمك على واتساب.">
 <meta property="og:title" content="أحمد حمدي | هويات بصرية فاخرة">
 <meta property="og:description" content="لوجو وهوية بصرية كاملة تليق بطموح علامتك التجارية.">
@@ -13,23 +13,24 @@
 :root{--ink:#12100e;--smoke:#1c1916;--line:#352f28;--gold:#c8a15a;--gold2:#e3c98f;--ivory:#f2ead9;--mute:#a1978a}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--ink);color:var(--ivory);font-family:'Segoe UI',Tahoma,Arial,sans-serif;line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{background:var(--ink);color:var(--ivory);font-family:'Segoe UI',Tahoma,Arial,sans-serif;line-height:1.7;font-size:17px}
 img{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-:lang(en),[dir="ltr"]{font-family:inherit}
-:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:inherit;font-weight:700;line-height:1.5;letter-spacing:0}
+h1,h2,h3{font-weight:700;line-height:1.5}
 h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
-.lead{color:var(--mute);max-width:560px;margin-bottom:38px}
+.lead{color:var(--mute);max-width:600px;margin-bottom:38px}
 section{padding:84px 0}
-header{position:sticky;top:0;z-index:20;background:rgba(18,16,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-.brand{display:flex;align-items:center;gap:12px;font-family:'Segoe UI',Tahoma,Arial,sans-serif;font-size:19px;font-weight:700;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:20;background:rgba(18,16,14,.95);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700}
 .brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid var(--gold)}
 nav{display:flex;gap:26px;font-size:15px;color:var(--mute)}
 nav a:hover{color:var(--gold2)}
-.btn{display:inline-block;background:var(--gold);color:#1a140a;font-weight:600;padding:13px 28px;border-radius:2px;transition:background .2s}
+.menu-btn{display:none;background:none;border:1px solid var(--gold);color:var(--ivory);font-size:22px;padding:4px 12px;border-radius:4px;cursor:pointer}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:14px 22px}
+.mobile-nav.open{display:flex;flex-direction:column;gap:14px}
+.btn{display:inline-block;background:var(--gold);color:#1a140a;font-weight:700;padding:13px 28px;border-radius:4px;border:0;cursor:pointer;text-align:center}
 .btn:hover{background:var(--gold2)}
 .btn.ghost{background:none;color:var(--ivory);border:1px solid var(--gold)}
 .btn.ghost:hover{background:var(--gold);color:#1a140a}
@@ -41,39 +42,56 @@ nav a:hover{color:var(--gold2)}
 .cta{display:flex;gap:14px;flex-wrap:wrap}
 .status{display:flex;align-items:center;gap:10px;color:var(--gold2);font-size:15px;margin-bottom:22px}
 .status i{width:9px;height:9px;border-radius:50%;background:#6fcf7f;box-shadow:0 0 0 4px rgba(111,207,127,.18)}
-.logoframe{border:1px solid var(--gold);padding:14px;position:relative}
-.logoframe::after{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--line);z-index:-1}
+.logoframe{border:1px solid var(--gold);padding:14px;background:#1c1916}
 .logoframe img{width:100%;aspect-ratio:1;object-fit:cover}
 .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;color:var(--mute);font-size:15px}
 .tags span{border-inline-start:2px solid var(--gold);padding-inline-start:10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.stat{border:1px solid var(--line);background:var(--smoke);padding:18px;text-align:center;border-radius:6px}
+.stat b{display:block;font-size:30px;color:var(--gold2)}
+.stat span{color:var(--mute);font-size:14px}
+.srv{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);background:var(--smoke);padding:26px;border-radius:6px}
+.card h3{font-size:21px;margin:10px 0 8px}
+.card p{color:var(--mute);font-size:15.5px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.filter{border:1px solid var(--line);background:none;color:var(--mute);padding:8px 18px;border-radius:30px;cursor:pointer;font:inherit;font-size:15px}
+.filter.active,.filter:hover{background:var(--gold);color:#1a140a;border-color:var(--gold);font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.work{position:relative;cursor:zoom-in;background:var(--smoke);border:1px solid var(--line);overflow:hidden;padding:0;text-align:inherit;color:inherit;font:inherit}
+.work{position:relative;cursor:zoom-in;background:var(--smoke);border:1px solid var(--line);overflow:hidden;padding:0;text-align:inherit;color:inherit;font:inherit;border-radius:6px;min-height:220px}
 .work.big{grid-column:span 2;grid-row:span 2}
-.work img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;transition:transform .5s}
+.work img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
 .work.big img{aspect-ratio:auto}
-.work:hover img{transform:scale(1.04)}
 .work figcaption{position:absolute;inset:auto 0 0 0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(18,16,14,.94));font-size:14px;color:var(--mute)}
-.work figcaption b{display:block;color:var(--ivory);font-family:'Segoe UI',Tahoma,Arial,sans-serif;font-size:18px;font-weight:700}
+.work figcaption b{display:block;color:var(--ivory);font-size:18px;font-weight:700}
+.work figcaption .cat{display:inline-block;background:var(--gold);color:#1a140a;font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px;margin-bottom:6px}
 .logos{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:22px}
 .logos .work img{aspect-ratio:16/9}
+.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1;background:linear-gradient(135deg,#2a231a,#1c1916);text-align:center;padding:20px;min-height:220px}
+.ph span{font-size:44px}.ph b{font-size:20px;margin:10px 0 6px}.ph small{color:var(--mute);font-size:14px}
+.about .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
+.about img{border-radius:8px;border:1px solid var(--gold);aspect-ratio:1;object-fit:cover;width:100%}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.tools span{border:1px solid var(--line);padding:6px 14px;border-radius:20px;font-size:14px;color:var(--gold2)}
+.testi{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.quote{border:1px solid var(--line);background:var(--smoke);padding:26px;border-radius:6px}
+.quote p{color:var(--ivory);font-size:16px;margin-bottom:16px}
+.quote b{color:var(--gold2)}.quote small{display:block;color:var(--mute);font-size:14px}
 .pk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-.pkg{border:1px solid var(--line);background:var(--smoke);padding:32px 26px;display:flex;flex-direction:column}
+.pkg{border:1px solid var(--line);background:var(--smoke);padding:32px 26px;display:flex;flex-direction:column;border-radius:6px}
 .pkg.feat{border-color:var(--gold);background:#221d17}
-.pkg h3{font-size:23px;margin-bottom:6px}
-.pkg .flag{color:var(--gold2);font-size:14px;margin-bottom:6px}
+.pkg h3{font-size:23px;margin-bottom:6px}.pkg .flag{color:var(--gold2);font-size:14px}
 .pkg .pr{color:var(--gold2);font-size:15px;margin:10px 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.pkg ul{list-style:none;margin-bottom:26px;flex:1}
-.pkg li{padding:5px 0 5px 0;color:var(--mute);font-size:16px}
+.pkg ul{list-style:none;margin-bottom:26px;flex:1}.pkg li{padding:5px 0;color:var(--mute);font-size:16px}
 .pkg li::before{content:"✓";color:var(--gold);margin-inline-end:10px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
-.step{padding:28px 22px 4px 22px;border-inline-start:1px solid var(--line)}
+.step{padding:28px 22px 4px;border-inline-start:1px solid var(--line)}
 .step:first-child{border-inline-start:0;padding-inline-start:0}
-.step em{font-family:inherit;font-style:normal;font-weight:800;font-size:36px;color:var(--gold)}
-.step h3{font-size:20px;margin:4px 0 6px}
-.step p{color:var(--mute);font-size:15.5px}
+.step em{font-style:normal;font-weight:800;font-size:36px;color:var(--gold)}
+.step h3{font-size:20px;margin:4px 0 6px}.step p{color:var(--mute);font-size:15.5px}
 details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
-summary::after{content:"+";color:var(--gold);font-size:24px;line-height:1}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";color:var(--gold);font-size:24px}
 details[open] summary::after{content:"–"}
 details p{color:var(--mute);margin-top:10px;max-width:640px}
 .final{text-align:center;background:var(--smoke);border-block:1px solid var(--line)}
@@ -81,160 +99,28 @@ details p{color:var(--mute);margin-top:10px;max-width:640px}
 .contacts{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:28px;color:var(--mute);font-size:15px}
 .contacts a:hover{color:var(--gold2)}
 footer{padding:26px 0;color:var(--mute);font-size:14px;text-align:center}
-.float{position:fixed;inset-inline-start:18px;bottom:18px;z-index:30;background:#25d366;color:#05230f;font-weight:600;padding:12px 20px;border-radius:40px;box-shadow:0 6px 22px rgba(0,0,0,.45)}
-dialog{background:none;border:0;max-width:92vw;max-height:92vh;margin:auto}
+.float{position:fixed;inset-inline-start:18px;bottom:18px;z-index:30;background:#25d366;color:#05230f;font-weight:700;padding:12px 20px;border-radius:40px}
+dialog{background:none;border:0;max-width:92vw;max-height:92vh;margin:auto;padding:0}
 dialog::backdrop{background:rgba(8,7,6,.92)}
-dialog img{max-height:86vh;border:1px solid var(--gold)}
-dialog button{display:block;margin:0 auto 12px;background:none;border:1px solid var(--gold);color:var(--ivory);padding:6px 18px;font:inherit;cursor:pointer}
-@media(max-width:860px){
-nav{display:none}
-.hero .wrap{grid-template-columns:1fr;gap:44px}
-.logoframe{max-width:300px}
-.grid,.pk{grid-template-columns:1fr 1fr}
-.work.big{grid-column:span 2;grid-row:auto}
-.pk .pkg:last-child{grid-column:span 2}
-.steps{grid-template-columns:1fr 1fr}
-.step:nth-child(3){border-inline-start:0;padding-inline-start:0}
-section{padding:60px 0}
-}
-@media(max-width:540px){
-body{font-size:16px}
-.grid,.pk,.logos,.steps{grid-template-columns:1fr}
-.work.big,.pk .pkg:last-child{grid-column:auto}
-.step{border-inline-start:0;padding-inline-start:0;border-bottom:1px solid var(--line);padding-bottom:20px}
-.cta .btn{width:100%;text-align:center}
-}
+dialog img{max-height:86vh;border:1px solid var(--gold);margin:0 auto}
+dialog button{display:block;margin:0 auto 12px;background:#1c1916;border:1px solid var(--gold);color:var(--ivory);padding:8px 22px;font:inherit;cursor:pointer;border-radius:4px}
+@media(max-width:860px){nav{display:none}.menu-btn{display:block}.hero .wrap,.about .wrap{grid-template-columns:1fr;gap:44px}.grid,.pk,.srv,.testi,.stats{grid-template-columns:1fr 1fr}.work.big{grid-column:span 2;grid-row:auto}section{padding:60px 0}}
+@media(max-width:540px){body{font-size:16px}.grid,.pk,.logos,.steps,.srv,.testi,.stats{grid-template-columns:1fr}.work.big{grid-column:auto}.cta .btn{width:100%}.brand span{display:none}}
 </style>
 </head>
 <body>
-
-<header>
-<div class="wrap">
-<a class="brand" href="#top"><img src="logo.jpg" alt="شعار أحمد حمدي"><span> Eng Ahmed Hamdy</span></a>
-<nav><a href="#work">أعمالي</a><a href="#packages">الباقات</a><a href="#process">طريقة الشغل</a><a href="#faq">أسئلة شائعة</a></nav>
+<header><div class="wrap">
+<a class="brand" href="#top"><img src="logo.jpg" alt="شعار أحمد حمدي" onerror="this.style.display='none'"><span>AHMED HAMDY</span></a>
+<nav><a href="#services">خدماتي</a><a href="#work">أعمالي</a><a href="#about">عني</a><a href="#packages">الباقات</a><a href="#faq">أسئلة شائعة</a></nav>
 <a class="btn sm" data-wa="أهلاً أحمد، عايز أعرف تفاصيل تصميم هوية بصرية لمشروعي" href="https://wa.me/201117764696">اطلب الآن</a>
-</div>
-</header>
-
+<button class="menu-btn" id="menuBtn">☰</button>
+</div><div class="mobile-nav" id="mobileNav"><a href="#services">خدماتي</a><a href="#work">أعمالي</a><a href="#about">عني</a><a href="#packages">الباقات</a><a href="#faq">أسئلة شائعة</a></div></header>
 <main id="top">
-
-<section class="hero">
-<div class="wrap">
-<div>
+<section class="hero"><div class="wrap"><div>
 <div class="status"><i></i>متاح لاستقبال مشاريع جديدة</div>
 <h1>أصمّم هوية بصرية تخلّي علامتك تبان أغلى وأكبر من حجمها</h1>
 <p>لوجو، ألوان، وتصميمات جاهزة للاستخدام للمطاعم والجيمات والمشاريع اللي عايزة تتميز من أول نظرة.</p>
-<div class="cta">
-<a class="btn" data-wa="أهلاً أحمد، عايز أبدأ مشروع هوية بصرية جديد" href="https://wa.me/201117764696">ابدأ مشروعك على واتساب</a>
-<a class="btn ghost" href="#work">شوف الأعمال</a>
-</div>
+<div class="cta"><a class="btn" data-wa="أهلاً أحمد، عايز أبدأ مشروع هوية بصرية جديد" href="https://wa.me/201117764696">ابدأ مشروعك على واتساب</a><a class="btn ghost" href="#work">شوف الأعمال</a></div>
 <div class="tags"><span>هوية بصرية كاملة</span><span>تصميم لوجو</span><span>منيو وسوشيال ميديا</span></div>
-</div>
-<div class="logoframe"><img src="logo.jpg" alt="ENG. AHMED HAMDY - Graphic Designer"></div>
-</div>
-</section>
-
-<section id="work">
-<div class="wrap">
-<h2>أعمال اتنفذت لعملاء حقيقيين</h2>
-<p class="lead">دوس على أي مشروع لتكبيره. كل شغل بيبدأ من فكرة العميل وبينتهي بملفات جاهزة للطباعة والنشر.</p>
-<div class="grid">
-<figure class="work big" tabindex="0" role="button"><img src="brand.jpg" alt="هوية بصرية AH" loading="lazy"><figcaption><b>AH - هوية بصرية متكاملة</b>لوجو، ألوان، وعناصر الهوية</figcaption></figure>
-<figure class="work" tabindex="0" role="button"><img src="perfume.jpg" alt="NOIR OR عطر فاخر" loading="lazy"><figcaption><b>NOIR OR</b>تصميم علامة عطر فاخر</figcaption></figure>
-<figure class="work" tabindex="0" role="button"><img src="gym-brand.jpg" alt="IRON HOUSE جيم" loading="lazy"><figcaption><b>IRON HOUSE</b>هوية جيم</figcaption></figure>
-<figure class="work" tabindex="0" role="button"><img src="menu.jpg" alt="منيو Burger Fakher" loading="lazy"><figcaption><b>BURGER FAKHER</b>تصميم منيو مطعم</figcaption></figure>
-<figure class="work" tabindex="0" role="button"><img src="cairo-roast-opening.jpg" alt="افتتاح Cairo Roast" loading="lazy"><figcaption><b>CAIRO ROAST</b>إعلان افتتاح</figcaption></figure>
-<figure class="work" tabindex="0" role="button"><img src="realestate.jpg" alt="فيلتك أحلامك عقارات" loading="lazy"><figcaption><b>فيلتك أحلامك</b>إعلان عقاري</figcaption></figure>
-</div>
-<div class="logos">
-<figure class="work" tabindex="0" role="button"><img src="iron-logo.jpg" alt="لوجو IRON HOUSE" loading="lazy"><figcaption><b>IRON HOUSE</b>لوجو</figcaption></figure>
-<figure class="work" tabindex="0" role="button"><img src="burger-logo.jpg" alt="لوجو BURGER HOUSE" loading="lazy"><figcaption><b>BURGER HOUSE</b>لوجو</figcaption></figure>
-</div>
-</div>
-</section>
-
-<section id="packages" style="background:var(--smoke);border-block:1px solid var(--line)">
-<div class="wrap">
-<h2>اختار الباقة اللي تناسب مشروعك</h2>
-<p class="lead">الأسعار بتتحدد حسب حجم الشغل. ابعتلي فكرتك على واتساب وهرد عليك بالسعر النهائي.</p>
-<div class="pk">
-<div class="pkg">
-<h3>لوجو أساسي</h3>
-<div class="pr">اسأل عن السعر</div>
-<ul><li>تصميم لوجو أصلي</li><li>الألوان والخطوط</li><li>ملفات PNG وPDF</li><li>تعديلات على التصميم</li></ul>
-<a class="btn ghost" data-wa="أهلاً أحمد، عايز أعرف سعر باقة اللوجو الأساسي" href="https://wa.me/201117764696">اطلب الباقة</a>
-</div>
-<div class="pkg feat">
-<div class="flag">الأكثر طلبًا</div>
-<h3>هوية كاملة</h3>
-<div class="pr">اسأل عن السعر</div>
-<ul><li>لوجو بأكتر من نسخة</li><li>دليل استخدام الهوية</li><li>كارت ومطبوعات</li><li>تصميمات سوشيال ميديا</li><li>ملفات مفتوحة للتعديل</li></ul>
-<a class="btn" data-wa="أهلاً أحمد، عايز أعرف سعر باقة الهوية الكاملة" href="https://wa.me/201117764696">اطلب الباقة</a>
-</div>
-<div class="pkg">
-<h3>تصميمات شهرية</h3>
-<div class="pr">اسأل عن السعر</div>
-<ul><li>بوستات سوشيال ميديا</li><li>إعلانات وعروض</li><li>منيو وتصميمات مطبوعة</li><li>التزام بهوية مشروعك</li></ul>
-<a class="btn ghost" data-wa="أهلاً أحمد، عايز أعرف تفاصيل باقة التصميمات الشهرية" href="https://wa.me/201117764696">اطلب الباقة</a>
-</div>
-</div>
-</div>
-</section>
-
-<section id="process">
-<div class="wrap">
-<h2>إزاي بنشتغل مع بعض</h2>
-<p class="lead">خطوات واضحة من أول رسالة لحد استلام الملفات.</p>
-<div class="steps">
-<div class="step"><em>1</em><h3>نفهم مشروعك</h3><p>بتحكيلي عن نشاطك وجمهورك والستايل اللي بتحبه.</p></div>
-<div class="step"><em>2</em><h3>أفكار واسكتشات</h3><p>بعرض عليك اتجاهات مختلفة تختار منها.</p></div>
-<div class="step"><em>3</em><h3>تعديلات</h3><p>بنعدّل التصميم المختار لحد ما يطلع زي ما تتمنى.</p></div>
-<div class="step"><em>4</em><h3>تسليم الملفات</h3><p>بتستلم كل الملفات جاهزة للطباعة والنشر.</p></div>
-</div>
-</div>
-</section>
-
-<section id="faq" style="padding-top:0">
-<div class="wrap">
-<h2>أسئلة شائعة</h2>
-<details><summary>أحتاج قد إيه لحد ما أستلم التصميم؟</summary><p>بتختلف حسب نوع الشغل. اللوجو والتصميمات البسيطة أسرع من الهوية الكاملة، وبحدد لك المدة بالظبط قبل ما نبدأ.</p></details>
-<details><summary>هل في تعديلات بعد التصميم الأول؟</summary><p>أيوه، فيه تعديلات على التصميم المختار لحد ما توافق عليه.</p></details>
-<details><summary>هستلم أي ملفات؟</summary><p>بتستلم ملفات جاهزة للطباعة والنشر على السوشيال ميديا، وفي الباقات الكاملة ملفات مفتوحة للتعديل.</p></details>
-<details><summary>أبدأ إزاي؟</summary><p>ابعتلي رسالة على واتساب بنوع مشروعك وفكرتك، وهرد عليك بالتفاصيل والسعر.</p></details>
-</div>
-</section>
-
-<section class="final">
-<div class="wrap">
-<h2>جاهز نبدأ مشروعك؟</h2>
-<p>ابعتلي فكرتك دلوقتي، وهرد عليك بالتفاصيل والسعر.</p>
-<a class="btn" data-wa="أهلاً أحمد، عايز أبدأ مشروعي" href="https://wa.me/201117764696">كلمني على واتساب</a>
-<div class="contacts">
-<a href="https://www.instagram.com/ahmed_hamdy_103" target="_blank" rel="noopener">Instagram @ahmed_hamdy_103</a>
-<a href="https://www.facebook.com/share/1FfRmGryxC/?mibextid=wwXIfr" target="_blank" rel="noopener">صفحة فيسبوك</a>
-<a href="tel:+201117764696" dir="ltr">01117764696</a>
-</div>
-</div>
-</section>
-
-</main>
-
-<footer>© 2026 ENG. AHMED HAMDY</footer>
-<a class="float" data-wa="أهلاً أحمد، عايز أستفسر عن خدماتك" href="https://wa.me/201117764696">واتساب</a>
-
-<dialog id="lb"><button type="button" id="cl">إغلاق</button><img alt=""></dialog>
-
-<script>
-var n="https://wa.me/201117764696?text=";
-document.querySelectorAll("[data-wa]").forEach(function(a){a.href=n+encodeURIComponent(a.dataset.wa)});
-var lb=document.getElementById("lb"),im=lb.querySelector("img");
-function open_(f){var s=f.querySelector("img");im.src=s.src;im.alt=s.alt;lb.showModal()}
-document.querySelectorAll(".work").forEach(function(f){
-f.addEventListener("click",function(){open_(f)});
-f.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();open_(f)}});
-});
-document.getElementById("cl").onclick=function(){lb.close()};
-lb.addEventListener("click",function(e){if(e.target===lb)lb.close()});
-</script>
-</body>
-</html>
+</div><div class="logoframe"><img src="logo.jpg" alt="ENG. AHMED HAMDY"></div></div>
+<div class="wrap"><div class="stats"><div class="stat"><b>+120</b><span>مشروع تم تنفيذه</span></div><div class="stat"><b>+85</b><span>عميل سعيد</span></div><div class="stat"><b>+4
