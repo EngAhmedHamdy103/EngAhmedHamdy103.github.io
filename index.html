@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أحمد حمدي | مصمم هوية بصرية ولوجو في مصر | ENG. 【entity-AHMED HAMDY¦canonical_name=AHMED HAMDY】</title>
+<title>أحمد حمدي | مصمم هوية بصرية ولوجو في مصر | ENG. AHMED HAMDY</title>
 <meta name="description" content="مصمم جرافيك متخصص في الهوية البصرية واللوجو للمطاعم والجيمات والعلامات الفاخرة. اطلب تصميمك على واتساب.">
 <meta property="og:title" content="أحمد حمدي | هويات بصرية فاخرة">
 <meta property="og:description" content="لوجو وهوية بصرية كاملة تليق بطموح علامتك التجارية.">
@@ -43,7 +43,7 @@ nav a:hover{color:var(--gold2)}
 .status{display:flex;align-items:center;gap:10px;color:var(--gold2);font-size:15px;margin-bottom:22px}
 .status i{width:9px;height:9px;border-radius:50%;background:#6fcf7f;box-shadow:0 0 0 4px rgba(111,207,127,.18)}
 .logoframe{border:1px solid var(--gold);padding:14px;background:#1c1916}
-.logoframe img{width:100%;aspect-ratio:1;object-fit:cover}
+.logoframe img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;color:var(--mute);font-size:15px}
 .tags span{border-inline-start:2px solid var(--gold);padding-inline-start:10px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
@@ -58,10 +58,10 @@ nav a:hover{color:var(--gold2)}
 .filter{border:1px solid var(--line);background:none;color:var(--mute);padding:8px 18px;border-radius:30px;cursor:pointer;font:inherit;font-size:15px}
 .filter.active,.filter:hover{background:var(--gold);color:#1a140a;border-color:var(--gold);font-weight:700}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.work{position:relative;cursor:zoom-in;background:var(--smoke);border:1px solid var(--line);overflow:hidden;padding:0;text-align:inherit;color:inherit;font:inherit;border-radius:6px;min-height:220px}
+.work{position:relative;cursor:zoom-in;background:var(--smoke);border:1px solid var(--line);overflow:hidden;padding:0;text-align:inherit;color:inherit;font:inherit;border-radius:6px}
 .work.big{grid-column:span 2;grid-row:span 2}
-.work img{width:100%;height:100%;aspect-ratio:1;object-fit:cover}
-.work.big img{aspect-ratio:auto}
+.work img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.work.big img{aspect-ratio:4/3}
 .work figcaption{position:absolute;inset:auto 0 0 0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(18,16,14,.94));font-size:14px;color:var(--mute)}
 .work figcaption b{display:block;color:var(--ivory);font-size:18px;font-weight:700}
 .work figcaption .cat{display:inline-block;background:var(--gold);color:#1a140a;font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px;margin-bottom:6px}
@@ -70,7 +70,7 @@ nav a:hover{color:var(--gold2)}
 .ph{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1;background:linear-gradient(135deg,#2a231a,#1c1916);text-align:center;padding:20px;min-height:220px;gap:6px}.ph .cat{background:var(--gold);color:#1a140a;font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px}
 .ph span{font-size:44px}.ph b{font-size:20px;margin:10px 0 6px}.ph small{color:var(--mute);font-size:14px}
 .about .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
-.about img{border-radius:8px;border:1px solid var(--gold);aspect-ratio:1;object-fit:cover;width:100%}
+.about img{border-radius:8px;border:1px solid var(--gold);aspect-ratio:1;object-fit:cover;width:100%;height:auto}
 .tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .tools span{border:1px solid var(--line);padding:6px 14px;border-radius:20px;font-size:14px;color:var(--gold2)}
 .testi{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -110,7 +110,7 @@ dialog button{display:block;margin:0 auto 12px;background:#1c1916;border:1px sol
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="#top"><img src="logo.jpg" alt="شعار أحمد حمدي" onerror="this.style.display='none'"><span>AHMED HAMDY</span></a>
+<a class="brand" href="#top"><img src="logo.jpg" alt="شعار أحمد حمدي"><span>AHMED HAMDY</span></a>
 <nav><a href="#services">خدماتي</a><a href="#work">أعمالي</a><a href="#about">عني</a><a href="#packages">الباقات</a><a href="#faq">أسئلة شائعة</a></nav>
 <a class="btn sm" data-wa="أهلاً أحمد، عايز أعرف تفاصيل تصميم هوية بصرية لمشروعي" href="https://wa.me/201117764696">اطلب الآن</a>
 <button class="menu-btn" id="menuBtn">☰</button>
@@ -125,8 +125,7 @@ dialog button{display:block;margin:0 auto 12px;background:#1c1916;border:1px sol
 </div><div class="logoframe"><img src="logo.jpg" alt="ENG. AHMED HAMDY"></div></div>
 <div class="wrap"><div class="stats"><div class="stat"><b>+120</b><span>مشروع تم تنفيذه</span></div><div class="stat"><b>+85</b><span>عميل سعيد</span></div><div class="stat"><b>+4</b><span>سنين خبرة</span></div><div class="stat"><b>100%</b><span>تسليم في المعاد</span></div></div></div></section>
 <section id="services"><div class="wrap"><h2>✅ الجديد - خدماتي</h2><p class="lead">كل اللي مشروعك محتاجه عشان يبان احترافي من أول يوم.</p>
-
-  <div class="srv">
+<div class="srv">
 <div class="card"><div>🎨</div><h3>هوية بصرية كاملة</h3><p>لوجو، ألوان، خطوط، ودليل استخدام الهوية كامل.</p></div>
 <div class="card"><div>✦</div><h3>تصميم لوجو</h3><p>لوجو أصلي ومميز، بأكتر من نسخة.</p></div>
 <div class="card"><div>🍔</div><h3>منيو مطاعم وكافيهات</h3><p>منيو شكله يفتح النفس ويخلي العميل يطلب أكتر.</p></div>
@@ -137,24 +136,24 @@ dialog button{display:block;margin:0 auto 12px;background:#1c1916;border:1px sol
 <section id="work"><div class="wrap"><h2>✅ الجديد - أعمال اتنفذت لعملاء حقيقيين (14 تصميم)</h2><p class="lead">دوس على أي مشروع لتكبيره. فلتر الأعمال حسب النوع.</p>
 <div class="filters"><button class="filter active" data-f="all">الكل</button><button class="filter" data-f="brand">هوية بصرية</button><button class="filter" data-f="logo">لوجو</button><button class="filter" data-f="menu">منيو ومطاعم</button><button class="filter" data-f="social">سوشيال ميديا</button><button class="filter" data-f="ads">إعلانات</button></div>
 <div class="grid">
-<figure class="work big" data-cat="brand" tabindex="0" role="button"><img src="brand.jpg" alt="هوية بصرية AH" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">هوية بصرية</span><b>AH - هوية بصرية متكاملة</b>لوجو، ألوان، وعناصر الهوية</figcaption></figure>
-<figure class="work" data-cat="brand" tabindex="0" role="button"><img src="perfume.jpg" alt="NOIR OR" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">هوية بصرية</span><b>NOIR OR</b>تصميم علامة عطر فاخر</figcaption></figure>
-<figure class="work" data-cat="brand" tabindex="0" role="button"><img src="gym-brand.jpg" alt="IRON HOUSE" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">هوية بصرية</span><b>IRON HOUSE</b>هوية جيم</figcaption></figure>
-<figure class="work" data-cat="menu" tabindex="0" role="button"><img src="menu.jpg" alt="BURGER FAKHER" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">منيو ومطاعم</span><b>BURGER FAKHER</b>تصميم منيو مطعم</figcaption></figure>
-<figure class="work" data-cat="social" tabindex="0" role="button"><img src="cairo-roast-opening.jpg" alt="CAIRO ROAST" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">سوشيال ميديا</span><b>CAIRO ROAST</b>إعلان افتتاح</figcaption></figure>
-<figure class="work" data-cat="ads" tabindex="0" role="button"><img src="realestate.jpg" alt="فيلتك أحلامك" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">إعلانات</span><b>فيلتك أحلامك</b>إعلان عقاري</figcaption></figure>
-<figure class="work" data-cat="social" tabindex="0" role="button"><img src="ramadan.jpg" alt="Ramadan Kareem" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">سوشيال ميديا</span><b>Ramadan Kareem</b><small>تصميم بوست رمضان</small></div></figure>
+<figure class="work big" data-cat="brand" tabindex="0" role="button"><img src="brand.jpg" alt="هوية بصرية AH" loading="lazy"><figcaption><span class="cat">هوية بصرية</span><b>AH - هوية بصرية متكاملة</b>لوجو، ألوان، وعناصر الهوية</figcaption></figure>
+<figure class="work" data-cat="brand" tabindex="0" role="button"><img src="perfume.jpg" alt="NOIR OR" loading="lazy"><figcaption><span class="cat">هوية بصرية</span><b>NOIR OR</b>تصميم علامة عطر فاخر</figcaption></figure>
+<figure class="work" data-cat="brand" tabindex="0" role="button"><img src="gym-brand.jpg" alt="IRON HOUSE" loading="lazy"><figcaption><span class="cat">هوية بصرية</span><b>IRON HOUSE</b>هوية جيم</figcaption></figure>
+<figure class="work" data-cat="menu" tabindex="0" role="button"><img src="menu.jpg" alt="BURGER FAKHER" loading="lazy"><figcaption><span class="cat">منيو ومطاعم</span><b>BURGER FAKHER</b>تصميم منيو مطعم</figcaption></figure>
+<figure class="work" data-cat="social" tabindex="0" role="button"><img src="cairo-roast-opening.jpg" alt="CAIRO ROAST" loading="lazy"><figcaption><span class="cat">سوشيال ميديا</span><b>CAIRO ROAST</b>إعلان افتتاح</figcaption></figure>
+<figure class="work" data-cat="ads" tabindex="0" role="button"><img src="realestate.jpg" alt="فيلتك أحلامك" loading="lazy"><figcaption><span class="cat">إعلانات</span><b>فيلتك أحلامك</b>إعلان عقاري</figcaption></figure>
+<figure class="work" data-cat="social" tabindex="0" role="button"><img src="ramadan.jpg" alt="Ramadan Kareem" loading="lazy"><figcaption><span class="cat">سوشيال ميديا</span><b>Ramadan Kareem</b><small>تصميم بوست رمضان</small></figcaption></figure>
 <figure class="work" data-cat="social" tabindex="0" role="button"><div class="ph"><span>🎶</span><span class="cat">سوشيال ميديا</span><b>CAIRO NIGHTS LIVE</b><small>بوستر حفلة</small></div></figure>
-<figure class="work" data-cat="ads" tabindex="0" role="button"><div class="ph"><span>🛍️</span><span class="cat">إعلانات</span><b>Fashion - 50% OFF</b><small>إعلان خصم</small></div></figure>
+<figure class="work" data-cat="ads" tabindex="0" role="button"><div class="ph"><span>🛍</span><span class="cat">إعلانات</span><b>Fashion - 50% OFF</b><small>إعلان خصم</small></div></figure>
 <figure class="work" data-cat="brand" tabindex="0" role="button"><div class="ph"><span>💼</span><span class="cat">هوية بصرية</span><b>Business Card</b><small>كارت ومطبوعات</small></div></figure>
 <figure class="work" data-cat="menu" tabindex="0" role="button"><div class="ph"><span>☕</span><span class="cat">منيو ومطاعم</span><b>Cafe Menu</b><small>تصميم منيو كافيه</small></div></figure>
 <figure class="work" data-cat="ads" tabindex="0" role="button"><div class="ph"><span>📦</span><span class="cat">إعلانات</span><b>Packaging</b><small>تصميم تغليف منتج</small></div></figure>
 </div>
 <div class="logos">
-<figure class="work" data-cat="logo" tabindex="0" role="button"><img src="iron-logo.jpg" alt="IRON HOUSE" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">لوجو</span><b>IRON HOUSE</b>لوجو</figcaption></figure>
-<figure class="work" data-cat="logo" tabindex="0" role="button"><img src="burger-logo.jpg" alt="BURGER HOUSE" loading="lazy" onerror="this.remove()"><figcaption><span class="cat">لوجو</span><b>BURGER HOUSE</b>لوجو</figcaption></figure>
+<figure class="work" data-cat="logo" tabindex="0" role="button"><img src="iron-logo.jpg" alt="IRON HOUSE" loading="lazy"><figcaption><span class="cat">لوجو</span><b>IRON HOUSE</b>لوجو</figcaption></figure>
+<figure class="work" data-cat="logo" tabindex="0" role="button"><img src="burger-logo.jpg" alt="BURGER HOUSE" loading="lazy"><figcaption><span class="cat">لوجو</span><b>BURGER HOUSE</b>لوجو</figcaption></figure>
 </div></div></section>
-<section id="about" class="about"><div class="wrap"><div><img src="logo.jpg" alt="أحمد حمدي"></div><div><h2>✅ الجديد - مين أحمد حمدي؟</h2><p class="lead">مصمم جرافيك من مصر، متخصص في الهويات البصرية اللي بتخلي المشروع الصغير يبان براند كبير. بشتغل مع مطاعم، جيمات، كافيهات، وبراندات ملابس وعقارات.</p><div class="tools"><span>【entity-Photoshop¦canonical_name=Photoshop】</span><span>Illustrator</span><span>InDesign</span><span>【entity-Figma¦canonical_name=Figma】</span></div><div style="margin-top:22px"><a class="btn" data-wa="أهلاً أحمد، عايز أشتغل معاك" href="https://wa.me/201117764696">اشتغل معايا</a></div></div></div></section>
+<section id="about" class="about"><div class="wrap"><div><img src="logo.jpg" alt="أحمد حمدي"></div><div><h2>✅ الجديد - مين أحمد حمدي؟</h2><p class="lead">مصمم جرافيك من مصر، متخصص في الهويات البصرية اللي بتخلي المشروع الصغير يبان براند كبير. بشتغل مع مطاعم، جيمات، كافيهات، وبراندات ملابس وعقارات.</p><div class="tools"><span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>Figma</span></div><div style="margin-top:22px"><a class="btn" data-wa="أهلاً أحمد، عايز أشتغل معاك" href="https://wa.me/201117764696">اشتغل معايا</a></div></div></div></section>
 <section><div class="wrap"><h2>✅ الجديد - عملائي بيقولوا ايه؟</h2><div class="testi"><div class="quote"><p>"اللوجو والهوية فرقوا معانا جداً، الصفحة بقت شكلها براند حقيقي."</p><b>صاحب مطعم BURGER FAKHER</b><small>هوية بصرية + منيو</small></div><div class="quote"><p>"شغل نضيف وملتزم بالمعاد، وعدّل معايا لحد ما وصلنا لأحسن شكل."</p><b>صاحب جيم IRON HOUSE</b><small>هوية جيم</small></div><div class="quote"><p>"تصميمات السوشيال ميديا خلت التفاعل يعلى، والإعلان جابلنا ناس كتير."</p><b>صاحب CAIRO ROAST</b><small>سوشيال ميديا</small></div></div></div></section>
 <section id="packages" style="background:var(--smoke);border-block:1px solid var(--line)"><div class="wrap"><h2>اختار الباقة اللي تناسب مشروعك</h2><p class="lead">الأسعار بتتحدد حسب حجم الشغل. ابعتلي فكرتك على واتساب وهرد عليك بالسعر النهائي.</p>
 <div class="pk">
@@ -187,4 +186,3 @@ var mb=document.getElementById("menuBtn"),mn=document.getElementById("mobileNav"
 </script>
 </body>
 </html>
-+
